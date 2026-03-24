@@ -1,0 +1,151 @@
+@import './base.css';
+
+/* src/assets/main.css */
+/* Fondo general */
+.bg-dark {
+  background: #f5f7fb;
+  color: #1e293b;
+
+  min-height: 100vh;
+  overflow-x: hidden;
+
+  padding: 32px;
+  text-align: left;
+}
+
+/* Secciones */
+.section {
+  width: 100%;
+  max-width: 1000px;
+  padding: 24px;
+  background: #ffffff;
+  color: #1e293b;
+  border-radius: 16px;
+  margin-bottom: 32px;
+
+  margin-right: auto;
+
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.06);
+}
+
+/* Header */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.section-header h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Scroll horizontal */
+.scroll-row {
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  gap: 16px;
+  width: 100%;
+  padding: 10px 4px;
+  box-sizing: border-box;
+  align-items: center;
+
+  scroll-behavior: smooth;
+}
+
+/* Scrollbar */
+.scroll-row::-webkit-scrollbar {
+  height: 6px;
+}
+
+.scroll-row::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+}
+
+/* Tarjetas */
+.media-card {
+  width: 180px;
+  flex: 0 0 auto;
+  background: #ffffff;
+  color: #1e293b;
+  border-radius: 16px;
+
+  border: 1px solid #e2e8f0;
+
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+/* Hover */
+.media-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.15); /* azul suave */
+}
+
+/* Títulos dentro de cards */
+.media-card .v-card-title {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Acciones */
+.media-card .v-card-actions {
+  padding-top: 0;
+}
+
+/* Empty state */
+.empty-state {
+  width: 100%;
+  color: #64748b;
+  font-size: 14px;
+  text-align: center;
+  padding: 40px 0;
+}
+
+/* Botones  */
+.v-btn.v-btn--variant-elevated,
+.v-btn.v-btn--variant-flat {
+  text-transform: none;
+  font-weight: 500;
+}
+
+:root {
+  --v-theme-primary: #2563eb; /* azul */
+}
+
+.character-card {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.character-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Detalle personaje */
+.detalle-card {
+  max-width: 500px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+/* Nombre */
+.detalle-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #1e293b;
+}
+
+/* Info */
+.detalle-info p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #475569;
+}
